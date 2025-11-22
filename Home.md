@@ -8,3 +8,6 @@ https://github.com/siid-dev/siid-quest/wiki/実施提案テンプレート
 
 ## PRテンプレート
 https://github.com/siid-dev/siid-quest/wiki/PRテンプレート
+
+## SiiD Learning README
+https://github.com/siid-dev/siid-quest/wiki/SiiD-Learning-README
