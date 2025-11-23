@@ -1,18 +1,18 @@
 # 各プロジェクトのREADME
 
-## SiiD Web
+## 1.SiiD Web
 https://github.com/seito-developer/siid-web
 
-## SiiD Learning
+## 2.SiiD Learning
 https://github.com/siid-dev/siid-quest/wiki/SiiD-Learning-README
 
-## SiiD BLOG
+## 3.SiiD BLOG
 https://github.com/seito-developer/siid-blog
 
 # SiiD Quest テンプレ
 
-## 実施提案テンプレート
+## a.実施提案テンプレート
 https://github.com/siid-dev/siid-quest/wiki/実施提案テンプレート
 
-## PRテンプレート
+## b.PRテンプレート
 https://github.com/siid-dev/siid-quest/wiki/PRテンプレート
